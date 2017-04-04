@@ -13,7 +13,9 @@ Try to tell me the bugs or enhancements about WoWoViewPager, or contact me with 
 #### [Basic Usage]()
 #### Basic Animations
 1. [Position Animation]()
+1. [Position 3D Animation]()
 1. [Translation Animation]()
+1. [Translation 3D Animation]()
 1. [Scale Animation]()
 1. [Alpha Animation]()
 1. [Rotation Animation]()
