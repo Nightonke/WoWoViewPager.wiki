@@ -1,6 +1,7 @@
 ##### Chapters
 
 [**Basic Usage**](https://github.com/Nightonke/WoWoViewPager/wiki/Basic-Usage)
+[**Ease**](https://github.com/Nightonke/WoWoViewPager/wiki/Ease)
 
 **Basic Animations**
 1. [Position Animation](https://github.com/Nightonke/WoWoViewPager/wiki/Position-Animation)
