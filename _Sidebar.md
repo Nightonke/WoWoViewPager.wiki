@@ -31,3 +31,7 @@
 1. [SVG Animation]()
 2. [GIF Animation]()
 3. [Custom Animation]()
+
+[**Version History**]()
+
+[**How WoWoViewPager Works**]()
