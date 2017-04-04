@@ -42,3 +42,4 @@ Try to tell me the bugs or enhancements about WoWoViewPager, or contact me with 
 3. [Custom Animation]()
 
 #### [Version History]()
+#### [How WoWoViewPager Works]()
