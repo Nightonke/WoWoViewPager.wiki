@@ -21,7 +21,7 @@
 
 ##### [Path Animation]()
 
-##### [WoWoViewPager Attributes]()
+[**WoWoViewPager Attributes**]()
 
 ##### Interface Expansibility
 1. [SVG Animation]()
