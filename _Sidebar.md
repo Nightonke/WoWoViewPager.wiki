@@ -1,5 +1,7 @@
 ##### Chapters
 
+[**Home**](https://github.com/Nightonke/WoWoViewPager/wiki)
+
 [**Basic Usage**](https://github.com/Nightonke/WoWoViewPager/wiki/Basic-Usage)
 
 [**Ease**](https://github.com/Nightonke/WoWoViewPager/wiki/Ease)
