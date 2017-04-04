@@ -10,3 +10,30 @@ Version 1.0.2 or below use the old api of WoWoViewPager. From version 2.0.0, bui
 Try to tell me the bugs or enhancements about WoWoViewPager, or contact me with Nightonke@outlook.com / 2584541288@qq.com. Before doing that, having a careful read on [read-me](https://github.com/Nightonke/WoWoViewPager), [wiki](https://github.com/Nightonke/WoWoViewPager/wiki) and [issues](https://github.com/Nightonke/WoWoViewPager/issues) is really helpful. 
 
 ### Documentation Chapters
+#### Basic Animations
+1. [Position Animation]()
+1. [Translation Animation]()
+1. [Scale Animation]()
+1. [Alpha Animation]()
+1. [Rotation Animation]()
+1. [Elevation Animation]()
+
+#### TextView Animations
+1. [TextView TextSize Animation]()
+1. [TextView TextColor Animation]()
+1. [TextView Text Animation]()
+
+#### Color Animations
+1. [Background Color Animation]()
+1. [Shape Color Animation]()
+1. [State-List Color Animation]()
+1. [Layer-List Color Animation]()
+
+#### [Path Animation]()
+
+#### [WoWoViewPager Attributes]()
+
+#### Interface Expansibility
+1. [SVG Animation]()
+2. [GIF Animation]()
+3. [Custom Animation]()
