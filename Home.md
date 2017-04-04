@@ -10,6 +10,7 @@ Version 1.0.2 or below use the old api of WoWoViewPager. From version 2.0.0, bui
 Try to tell me the bugs or enhancements about WoWoViewPager, or contact me with Nightonke@outlook.com / 2584541288@qq.com. Before doing that, having a careful read on [read-me](https://github.com/Nightonke/WoWoViewPager), [wiki](https://github.com/Nightonke/WoWoViewPager/wiki) and [issues](https://github.com/Nightonke/WoWoViewPager/issues) is really helpful. 
 
 ### Documentation Chapters
+#### [Basic Usage]()
 #### Basic Animations
 1. [Position Animation]()
 1. [Translation Animation]()
@@ -37,3 +38,5 @@ Try to tell me the bugs or enhancements about WoWoViewPager, or contact me with 
 1. [SVG Animation]()
 2. [GIF Animation]()
 3. [Custom Animation]()
+
+#### [Version History]()
