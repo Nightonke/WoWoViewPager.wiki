@@ -85,7 +85,7 @@ wowo.addAnimation(findViewById(R.id.test))
         .add(WoWoScaleAnimation.builder().page(3).start(0.5).end(1).fromX(1).toX(3).keepY(3).build());
 ```
 #### Ease
-In the builder of PageAnimation(WoWoScaleAnimation is a kind of PageAnimation), you can set the [Ease](https://github.com/Nightonke/WoWoViewPager/blob/master/wowoviewpager/src/main/java/com/nightonke/wowoviewpager/Enum/Ease.java) type of the animation and determine whether use same ease type when scrolling back. If the `sameEaseBack` method gets a `false` input, then the animation will use a correspondingly opposite ease type when scrolling back. For instance, `Ease.OutBack` for `Ease.InBack`, `Ease.InCubic` for Ease.OutCubic` etc.
+In the builder of PageAnimation(WoWoScaleAnimation is a kind of PageAnimation), you can set the [Ease](https://github.com/Nightonke/WoWoViewPager/blob/master/wowoviewpager/src/main/java/com/nightonke/wowoviewpager/Enum/Ease.java) type of the animation and determine whether use same ease type when scrolling back. If the `sameEaseBack` method gets a `false` input, then the animation will use a correspondingly opposite ease type when scrolling back. For instance, `Ease.OutBack` for `Ease.InBack`, `Ease.InCubic` for Ease.OutCubic` etc. For more introduction of ease, please check [Ease Wiki](https://github.com/Nightonke/WoWoViewPager/wiki/Ease).
 ```
 viewAnimation.add(WoWoScaleAnimation.builder().page(0).fromXY(1).toXY(0.5).ease(Ease.OutBack).sameEaseBack(true).build());
 ```
