@@ -1,3 +1,5 @@
+![WoWoPositionAnimation](https://github.com/Nightonke/WoWoViewPager/blob/master/Pictures/WoWoPositionAnimation.gif)
+
 [WoWoPosition3DAnimation](https://github.com/Nightonke/WoWoViewPager/blob/master/wowoviewpager/src/main/java/com/nightonke/wowoviewpager/Animation/WoWoPosition3DAnimation.java) changes x, y and z values of a view by method `setX`, `setY` and `setZ`. But please notice that `setZ` is available from Lollipop. So WoWoPosition3DAnimation is unable to change z value of a view below Lollipop. WoWoPosition3DAnimation is similar to [WoWoPositionAnimation](https://github.com/Nightonke/WoWoViewPager/wiki/Position-Animation), so there is no example in the demo.
 ```
 viewAnimation.add(WoWoPosition3DAnimation.builder().page(0)
