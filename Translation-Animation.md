@@ -25,4 +25,4 @@ private void addAnimations() {
 ```
 WoWoTranslationAnimation extends [XYPageAnimation](https://github.com/Nightonke/WoWoViewPager/blob/master/wowoviewpager/src/main/java/com/nightonke/wowoviewpager/Animation/XYPageAnimation.java) and [PageAnimation](https://github.com/Nightonke/WoWoViewPager/blob/master/wowoviewpager/src/main/java/com/nightonke/wowoviewpager/Animation/PageAnimation.java). Check more implementation details in its father classes.
 #### Methods List of WoWoTranslationAnimation.builder()
-<img src="https://github.com/Nightonke/WoWoViewPager/blob/master/Pictures/WoWoPositionAnimationBuilderMethods.png" width=400>
+<img src="https://github.com/Nightonke/WoWoViewPager/blob/master/Pictures/XYPageAnimationBuilderMethods.png" width=400>
