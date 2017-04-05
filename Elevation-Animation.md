@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/Nightonke/WoWoViewPager/blob/master/Pictures/WoWoElevationAnimation.gif)
 
 WoWoElevationAnimation changes the `elevation` value of a view by method `setElevation`. Notice this method is only available from Lollipop.
 ```
