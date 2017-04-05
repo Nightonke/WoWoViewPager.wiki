@@ -2,7 +2,7 @@ In [Basic Usage](https://github.com/Nightonke/WoWoViewPager/wiki/Basic-Usage), a
 
 <img src="https://github.com/Nightonke/WoWoViewPager/blob/master/Pictures/ease.png">
 
-For the enums corresponding to the above eases, please check the [Ease.Class](https://github.com/Nightonke/WoWoViewPager/blob/master/wowoviewpager/src/main/java/com/nightonke/wowoviewpager/Enum/Ease.java). But, what if I want to use the other ease? Ease in fact, as implement in WoWoViewPager, is a kind of `TimeInterpolator`. So, you can use custom `TimeInterpolator` in builders of PageAnimation by:
+For the enums corresponding to the above eases, please check the [Ease.Class](https://github.com/Nightonke/WoWoViewPager/blob/master/wowoviewpager/src/main/java/com/nightonke/wowoviewpager/Enum/Ease.java). But, what if I want to use the other ease? Ease, in fact, as implement in WoWoViewPager, is a kind of `TimeInterpolator`. So, you can use custom `TimeInterpolator` in builders of PageAnimation by:
 ```
 viewAnimation.add(WoWoScaleAnimation.builder()
         .page(0)
