@@ -1,4 +1,4 @@
-To introduce how to use WoWoViewPager, I will take scale animation as an example. Typically, 3 steps are need to create animations with WoWoViewPager. Check [WoWoScaleAnimationActivity](https://github.com/Nightonke/WoWoViewPager/blob/master/app/src/main/java/com/nightonke/wowoviewpagerexample/WoWoScaleAnimationActivity.java) file for more details.
+To introduce how to use WoWoViewPager, I will take scale animation as an example. Typically, 3 steps are necessary to create animations with WoWoViewPager. Check [WoWoScaleAnimationActivity](https://github.com/Nightonke/WoWoViewPager/blob/master/app/src/main/java/com/nightonke/wowoviewpagerexample/WoWoScaleAnimationActivity.java) file for more details.
 
 ### Add WoWoViewPager
 Add WoWoViewPager in the .xml file of the activity.
