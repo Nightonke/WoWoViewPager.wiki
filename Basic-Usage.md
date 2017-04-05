@@ -150,3 +150,13 @@ wowo.ready();
 The effect as below:
 
 <img src="https://github.com/Nightonke/WoWoViewPager/blob/master/Pictures/WoWoScaleAnimation.gif">
+
+### Combine Animations
+Now it's your time to design. Combine the animations supported by WoWoViewPager in your way to make your application guide page like the follows:
+
+<img src="https://github.com/Nightonke/WoWoViewPager/blob/master/Pictures/GuidePage1.gif">
+<img src="https://github.com/Nightonke/WoWoViewPager/blob/master/Pictures/GuidePage2.gif">
+
+You can check the implementations of the example guide pages: [Example1](https://github.com/Nightonke/WoWoViewPager/blob/master/app/src/main/java/com/nightonke/wowoviewpagerexample/GuidePageActivity1.java) [Example2](https://github.com/Nightonke/WoWoViewPager/blob/master/app/src/main/java/com/nightonke/wowoviewpagerexample/GuidePageActivity2.java)
+
+If you wanna custom your own animation, check [this](https://github.com/Nightonke/WoWoViewPager/wiki/Custom-Animation) for here.
