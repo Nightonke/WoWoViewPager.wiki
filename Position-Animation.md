@@ -1,6 +1,6 @@
 ![WoWoPositionAnimation](https://github.com/Nightonke/WoWoViewPager/blob/master/Pictures/WoWoPositionAnimation.gif)
 
-[WoWoPositionAnimation](https://github.com/Nightonke/WoWoViewPager/blob/master/wowoviewpager/src/main/java/com/nightonke/wowoviewpager/Animation/WoWoPositionAnimation.java) change x/y of a view by method `setX` and `setY`.
+[WoWoPositionAnimation](https://github.com/Nightonke/WoWoViewPager/blob/master/wowoviewpager/src/main/java/com/nightonke/wowoviewpager/Animation/WoWoPositionAnimation.java) change x and y value of a view by method `setX` and `setY`.
 ```
 viewAnimation.add(WoWoPositionAnimation.builder().page(0)
         .fromX(view.getX()).toX(0)
