@@ -12,6 +12,7 @@ Try to tell me the bugs or enhancements about WoWoViewPager, or contact me with 
 ### Documentation Chapters
 #### [Basic Usage](https://github.com/Nightonke/WoWoViewPager/wiki/Basic-Usage)
 #### [Ease](https://github.com/Nightonke/WoWoViewPager/wiki/Ease)
+#### [Chameleon](https://github.com/Nightonke/WoWoViewPager/wiki/Chameleon)
 #### Basic Animations
 1. [Position Animation](https://github.com/Nightonke/WoWoViewPager/wiki/Position-Animation)
 1. [Position 3D Animation](https://github.com/Nightonke/WoWoViewPager/wiki/Position-3D-Animation)
