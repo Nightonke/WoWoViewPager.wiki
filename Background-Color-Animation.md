@@ -1,6 +1,6 @@
 ![](https://github.com/Nightonke/WoWoViewPager/blob/master/Pictures/WoWoBackgroundColorAnimation.gif)
 
-[WoWoBackgroundColorAnimation](https://github.com/Nightonke/WoWoViewPager/blob/master/wowoviewpager/src/main/java/com/nightonke/wowoviewpager/Animation/WoWoBackgroundColorAnimation.java) changes the background color of a view by calling its `setBackgroundColor` method.
+[WoWoBackgroundColorAnimation](https://github.com/Nightonke/WoWoViewPager/blob/master/wowoviewpager/src/main/java/com/nightonke/wowoviewpager/Animation/WoWoBackgroundColorAnimation.java) changes the background color of a view by calling its `setBackgroundColor` method. Check the [demo activity](https://github.com/Nightonke/WoWoViewPager/blob/master/app/src/main/java/com/nightonke/wowoviewpagerexample/WoWoBackgroundColorAnimationActivity.java) for more details.
 ```
 @Override
 protected void onCreate(Bundle savedInstanceState) {
