@@ -8,6 +8,8 @@
 
 [**Chameleon**](https://github.com/Nightonke/WoWoViewPager/wiki/Chameleon)
 
+[**Typewriter**](https://github.com/Nightonke/WoWoViewPager/wiki/Typewriter)
+
 **Basic Animations**
 1. [Position Animation](https://github.com/Nightonke/WoWoViewPager/wiki/Position-Animation)
 1. [Position 3D Animation](https://github.com/Nightonke/WoWoViewPager/wiki/Position-3D-Animation)
