@@ -26,7 +26,7 @@ Sometimes you may want WoWoViewPager to be undraggable:
 ```
 wowo.setDraggable(false);
 ```
-When the WoWoViewPager is undraggable, you can call `wowo.next()` to scroll WoWoViewPager to next page and `wowo.previous()` on the contrary. When the WoWoViewPager is undraggable, you can adjust the duration of scrolling between pages:
+When the WoWoViewPager is undraggable, you can call `wowo.next()` to scroll WoWoViewPager to next page and `wowo.previous()` on the contrary. The duration of scrolling is able to changed:
 ```
 wowo.setScrollDuration(1000);
 ```
