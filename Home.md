@@ -40,10 +40,10 @@ Try to tell me the bugs or enhancements about WoWoViewPager, or contact me with 
 #### [WoWoViewPager Attributes](https://github.com/Nightonke/WoWoViewPager/wiki/WoWoViewPager-Attributes)
 
 #### Interface Expansibility
+1. [Custom Animation](https://github.com/Nightonke/WoWoViewPager/wiki/Custom-Animation)
 1. [SVG Animation](https://github.com/Nightonke/WoWoViewPager/wiki/SVG-Animation)
-2. [GIF Animation](https://github.com/Nightonke/WoWoViewPager/wiki/GIF-Animation)
-3. [Custom Animation](https://github.com/Nightonke/WoWoViewPager/wiki/Custom-Animation)
-4. [Interface Animation](https://github.com/Nightonke/WoWoViewPager/wiki/Interface-Animation)
+1. [GIF Animation](https://github.com/Nightonke/WoWoViewPager/wiki/GIF-Animation)
+1. [Interface Animation](https://github.com/Nightonke/WoWoViewPager/wiki/Interface-Animation)
 
 #### [Version History](https://github.com/Nightonke/WoWoViewPager/wiki/Version-History)
 #### [How WoWoViewPager Works](https://github.com/Nightonke/WoWoViewPager/wiki/How-WoWoViewPager-Works)
