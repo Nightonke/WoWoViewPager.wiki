@@ -120,3 +120,6 @@ public class CustomSomeSingleColorAnimation extends SingleColorPageAnimation {
 }
 ```
 Similar to customizing PageAnimation, in `toStartState`, `toMiddleState` and `toEndState` methods, you have to change the color of some attributes of a view. The parameters `fromColor`, `toColor`, `chameleon` and method `middleColor` are already defined in SingleColorPageAnimation.
+
+
+For a demo of customize-animation, check [CustomAnimation](https://github.com/Nightonke/WoWoViewPager/blob/master/app/src/main/java/com/nightonke/wowoviewpagerexample/CustomAnimation.java) and [CustomAnimationActivity](https://github.com/Nightonke/WoWoViewPager/blob/master/app/src/main/java/com/nightonke/wowoviewpagerexample/CustomAnimationActivity.java) for more details.
