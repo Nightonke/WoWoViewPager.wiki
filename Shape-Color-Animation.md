@@ -8,7 +8,7 @@
     <solid android:color="@color/red"/>
 </shape>
 ```
-Then in activity file:
+Then in [activity](https://github.com/Nightonke/WoWoViewPager/blob/master/app/src/main/java/com/nightonke/wowoviewpagerexample/WoWoShapeColorAnimationActivity.java) file:
 ```
 @Override
 protected void onCreate(Bundle savedInstanceState) {
