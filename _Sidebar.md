@@ -39,6 +39,7 @@
 1. [SVG Animation](https://github.com/Nightonke/WoWoViewPager/wiki/SVG-Animation)
 2. [GIF Animation](https://github.com/Nightonke/WoWoViewPager/wiki/GIF-Animation)
 3. [Custom Animation](https://github.com/Nightonke/WoWoViewPager/wiki/Custom-Animation)
+4. [Interface Animation](https://github.com/Nightonke/WoWoViewPager/wiki/Interface-Animation)
 
 [**Version History**](https://github.com/Nightonke/WoWoViewPager/wiki/Version-History)
 
