@@ -37,9 +37,9 @@
 
 **Interface Expansibility**
 1. [Custom Animation](https://github.com/Nightonke/WoWoViewPager/wiki/Custom-Animation)
+1. [Interface Animation](https://github.com/Nightonke/WoWoViewPager/wiki/Interface-Animation)
 1. [SVG Animation](https://github.com/Nightonke/WoWoViewPager/wiki/SVG-Animation)
 1. [GIF Animation](https://github.com/Nightonke/WoWoViewPager/wiki/GIF-Animation)
-1. [Interface Animation](https://github.com/Nightonke/WoWoViewPager/wiki/Interface-Animation)
 
 [**Version History**](https://github.com/Nightonke/WoWoViewPager/wiki/Version-History)
 
