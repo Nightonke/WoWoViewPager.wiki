@@ -8,6 +8,7 @@ protected void onCreate(Bundle savedInstanceState) {
     addAnimations(findViewById(R.id.test1), Chameleon.RGB);
     addAnimations(findViewById(R.id.test2), Chameleon.HSV);
 }
+
 private void addAnimations(View view, Chameleon chameleon) {
     ViewAnimation viewAnimation = new ViewAnimation(view);
     viewAnimation.add(WoWoTextViewColorAnimation.builder().page(0)
